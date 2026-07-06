@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marché Facile - Services & Produits</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1 class="logo">🛒 Marché <span>Facile</span></h1>
+            <div class="cart-icon">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="subtitle">Vos commerçants et professionnels à domicile en un clic.</p>
+            <h2>Trouvez un produit ou un service local</h2>
+            
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" placeholder="Un électricien, des tomates, une coiffeuse...">
+                <button>Trouver</button>
+            </div>
+        </section>
+
+        <section class="categories-section">
+            <div class="categories-scroll">
+                <button class="category-item active"><span class="cat-icon">✨</span> Tous</button>
+                <button class="category-item"><span class="cat-icon">🍅</span> Marché</button>
+                <button class="category-item"><span class="cat-icon">💇‍♀️</span> Coiffure</button>
+                <button class="category-item"><span class="cat-icon">⚡</span> Électricité</button>
+                <button class="category-item"><span class="cat-icon">🧼</span> Nettoyage</button>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <h3>Disponibles près de chez vous</h3>
+            <div class="products-grid">
+                
+                <div class="product-card" data-category="marche">
+                    <div class="product-emoji">🍅</div>
+                    <div class="product-info">
+                        <span class="badge badge-marche">Marché</span>
+                        <h4>Tomates fraîches</h4>
+                        <p class="seller-name">Chez Tantie Sarah</p>
+                        <p class="price">500 F CFA <span class="unit">/ le tas</span></p>
+                        <button class="add-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="coiffure">
+                    <div class="product-emoji">💇‍♀️</div>
+                    <div class="product-info">
+                        <span class="badge badge-service">Service</span>
+                        <h4>Tresses & Coiffure</h4>
+                        <p class="seller-name">Awa Coiffure (À domicile)</p>
+                        <p class="price">5 000 F CFA <span class="unit">/ À partir de</span></p>
+                        <button class="contact-btn">Réserver le service</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="electricite">
+                    <div class="product-emoji">⚡</div>
+                    <div class="product-info">
+                        <span class="badge badge-service">Service</span>
+                        <h4>Dépannage Électrique</h4>
+                        <p class="seller-name">M. Kouadio (Électricien)</p>
+                        <p class="price">Sur Devis <span class="unit">/ Déplacement inclus</span></p>
+                        <button class="contact-btn">Contacter l'artisan</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="marche">
+                    <div class="product-emoji">🍗</div>
+                    <div class="product-info">
+                        <span class="badge badge-marche">Marché</span>
+                        <h4>Poulet de chair frais</h4>
+                        <p class="seller-name">Soum Royal Volailles</p>
+                        <p class="price">3 500 F CFA <span class="unit">/ l'unité</span></p>
+                        <button class="add-btn">Ajouter au panier</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- Barre de recherche principale -->
+<div class="search-container">
+    <input type="text" placeholder="Rechercher un produit, un peintre, un maçon...">
+    <button>Rechercher</button>
+</div>
+
+<!-- Section des Catégories Principales -->
+<main class="categories-container">
+    
+    <!-- Bloc Supermarché & Courses -->
+    <section class="card-category">
+        <h3>🛒 Supermarchés & Marchés</h3>
+        <p>Faites vos courses en ligne et faites-vous livrer à domicile.</p>
+    </section>
+
+    <!-- Bloc Restauration -->
+    <section class="card-category">
+        <h3>🍳 Restauration</h3>
+        <p>Commandez vos plats préférés auprès des meilleurs restos.</p>
+    </section>
+
+    <!-- Bloc Artisans & Ouvriers -->
+    <section class="card-category">
+        <h3>🛠️ Artisans & Travaux</h3>
+        <p>Trouvez un menuisier, maçon ou peintre qualifié près de chez vous.</p>
+    </section>
+
+    <!-- Bloc Beauté -->
+    <section class="card-category">
+        <h3>💇‍♀️ Coiffure & Esthétique</h3>
+        <p>Prenez rendez-vous avec des coiffeuses à domicile.</p>
+    </section>
+
+</main>
+<!-- Section Profil Artisan -->
+<section class="artisan-profile">
+    <div class="artisan-header">
+        <!-- Photo de l'artisan -->
+        <div class="artisan-avatar">
+            <img src="https://via.placeholder.com/80" alt="Photo de l'artisan">
+        </div>
+        
+        <!-- Infos principales -->
+        <div class="artisan-info">
+            <h2>Alpha K.</h2>
+            <span class="badge-metier">🛠️ Menuisier professionnel</span>
+            <p class="artisan-location">📍 Yopougon, Abidjan</p>
+        </div>
+    </div>
+
+    <!-- Zone Présentation Vocale -->
+    <div class="vocal-container">
+        <p><strong>🎙️ Écouter sa présentation :</strong></p>
+        <!-- Lecteur audio standard du téléphone -->
+        <audio controls src="audio/presentation-menuisier.mp3">
+            Votre navigateur ne prend pas en charge l'écoute audio.
+        </audio>
+    </div>
+
+    <!-- Actions de contact direct -->
+    <div class="artisan-actions">
+        <a href="tel:+22500000000" class="btn-call">📞 Appeler directement</a>
+        <a href="https://wa.me/22500000000" class="btn-whatsapp" target="_blank">💬 Discuter sur WhatsApp</a>
+    </div>
+</section>
+<!-- En-tête de l'application -->
+<header class="app-header">
+    <h1>Marché Facile</h1>
+</header>
+
+<main class="container">
+    
+    <!-- Menu Principal (4 Grands Boutons) -->
+    <section class="dashboard-grid">
+        <div class="dash-card">
+            <span class="icon blue-bg">📷</span>
+            <h3>Ajouter un produit</h3>
+        </div>
+        <div class="dash-card">
+            <span class="icon brown-bg">🛒</span>
+            <h3>Voir mes produits</h3>
+        </div>
+        <div class="dash-card">
+            <span class="icon green-bg">🗣️</span>
+            <h3>Écouter commandes</h3>
+        </div>
+        <div class="dash-card">
+            <span class="icon grey-bg">⚙️</span>
+            <h3>Aide / Réglages</h3>
+        </div>
+    </section>
+
+    <!-- Section Liste des Produits (Voir mes produits) -->
+    <section class="products-section">
+        <h2>Voir mes produits</h2>
+        
+        <div class="products-list">
+            <!-- Produit 1 -->
+            <div class="product-item">
+                <img src="https://images.unsplash.com/photo-1627914436577-49520977823e?q=80&w=150" alt="Gombo frais" class="product-img">
+                <div class="product-details">
+                    <h4>Gombo frais</h4>
+                    <p class="price">300 FCFA</p>
+                </div>
+            </div>
+
+            <!-- Produit 2 -->
+            <div class="product-item">
+                <img src="https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?q=80&w=150" alt="Poisson" class="product-img">
+                <div class="product-details">
+                    <h4>Poisson</h4>
+                    <p class="price">1 500 FCFA</p>
+                </div>
+            </div>
+
+            <!-- Produit 3 -->
+            <div class="product-item">
+                <img src="https://images.unsplash.com/photo-1590371987514-61c028aa07e3?q=80&w=150" alt="Aubergines" class="product-img">
+                <div class="product-details">
+                    <h4>Aubergines</h4>
+                    <p class="price">400 FCFA</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
